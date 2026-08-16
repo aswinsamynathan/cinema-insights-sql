@@ -249,4 +249,4 @@ inner join lang_mast as l
 inner join  act_mast as a
 	on m.act_id = a.act_id
 group by a.act_name
-having count( distinct Lang_name) > 3;o
+having count( distinct Lang_name) > 3;
